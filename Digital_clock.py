@@ -95,10 +95,10 @@ class Digital_clock(QWidget):
         self.update_time()
 
     def transition1(self):
-        subprocess.Popen([sys.executable, "C:\\Users\\aiyub\\Downloads\\Python\\PROJECTS\\Python\\GUI\\Digital clock\\Stopwatch.py"])
+        subprocess.Popen([sys.executable, "C:\\Users\\<USER>\\Downloads\\Python\\PROJECTS\\Python\\GUI\\Digital clock\\Stopwatch.py"])
         self.hide()
     def transition2(self):
-        subprocess.Popen([sys.executable, "C:\\Users\\aiyub\\Downloads\\Python\\PROJECTS\\Python\\GUI\\Digital clock\\Timer.py"])
+        subprocess.Popen([sys.executable, "C:\\Users\\<USER>\\Downloads\\Python\\PROJECTS\\Python\\GUI\\Digital clock\\Timer.py"])
         self.hide()
 
 if __name__ == '__main__':
