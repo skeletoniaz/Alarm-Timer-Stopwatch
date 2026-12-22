@@ -21,3 +21,6 @@ Prerequisites
 
 • Python 3.7+
 • PyQt5
+
+#Before use
+You will have to swap out the file names (audio files) and file paths to better fit your device and use
