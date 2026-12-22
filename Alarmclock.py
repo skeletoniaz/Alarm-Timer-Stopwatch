@@ -3,7 +3,7 @@ import time
 import pygame
 
 def set_alarm(alarm_time):
-    sound_file="C:\\Users\\aiyub\\Downloads\\Python\\PROJECTS\\shinra tensei.mp3"
+    sound_file="C:\\Users\\<USER>\\Downloads\\Python\\PROJECTS\\shinra tensei.mp3"
     
     is_running = True
     while is_running:
