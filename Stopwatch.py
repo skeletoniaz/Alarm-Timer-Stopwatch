@@ -94,9 +94,11 @@ class Stopwatch(QWidget):
         self.time_label.setText(self.format_time(self.time))
 
     def transition1(self):
+        #replace name of files
         subprocess.Popen([sys.executable, "C:\\Users\\<USER>\\Downloads\\Python\\PROJECTS\\Python\\GUI\\Digital clock\\Digital_clock.py"])
         self.hide()
     def transition2(self):
+        #replace name of files
         subprocess.Popen([sys.executable, "C:\\Users\\<USER>\\Downloads\\Python\\PROJECTS\\Python\\GUI\\Digital clock\\Timer.py"])
         self.hide()
 if __name__ == '__main__':
