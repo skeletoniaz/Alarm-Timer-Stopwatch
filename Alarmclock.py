@@ -3,6 +3,7 @@ import time
 import pygame
 
 def set_alarm(alarm_time):
+    #replace name of files
     sound_file="C:\\Users\\<USER>\\Downloads\\Python\\PROJECTS\\<AUDIO FILE>.mp3"
     
     is_running = True
