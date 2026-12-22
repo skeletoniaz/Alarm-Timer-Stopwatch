@@ -12,7 +12,8 @@ class Digital_timer(QWidget):
         self.time_label = QLabel("TIMER \n ",self)
         self.time_label.setObjectName("time_label")
         self.timer_label = QLabel("Timer set for: ",self)
-        self.sound_file="C:\\Users\\aiyub\\Downloads\\Python\\PROJECTS\\shinra tensei.mp3"
+        #replace name of files
+        self.sound_file="C:\\Users\\<USER>\\Downloads\\Python\\PROJECTS\\<AUDIO FILE>.mp3"
         
         self.timer_set = QTextEdit(self)
 
@@ -113,11 +114,13 @@ class Digital_timer(QWidget):
         hours = int(x / 3600) % 24
         days = int(x / (3600*24))
         self.time_label.setText(f" \n {days}:{hours:02}:{minutes:02}:{seconds:02}")
-
+        
     def transition1(self):
+    #replace name of files
         subprocess.Popen([sys.executable, "C:\\Users\\<USER>\\Downloads\\Python\\PROJECTS\\Python\\GUI\\Digital clock\\Stopwatch.py"])
         self.hide()
     def transition2(self):
+    #replace name of files
         subprocess.Popen([sys.executable, "C:\\Users\\<USER>\\Downloads\\Python\\PROJECTS\\Python\\GUI\\Digital clock\\Digital_clock.py"])
         self.hide()
 
