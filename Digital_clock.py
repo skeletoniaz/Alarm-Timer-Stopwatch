@@ -57,7 +57,7 @@ class Digital_clock(QWidget):
         self.alarm_set.setStyleSheet("font-size : 15px")
 
         self.alarm_label.setFixedSize(300,50)
-        #self.alarm_label.setAlignment
+
         self.alarm_label.setGeometry((self.width() - self.alarm_label.width())//2, 70,300,20)
 
         vbox = QVBoxLayout()
@@ -73,7 +73,7 @@ class Digital_clock(QWidget):
         self.time_label.setAlignment(Qt.AlignCenter)
 
         self.timer.timeout.connect(self.update_time)
-        self.timer.start(1000) # 1000 means 1000 ms
+        self.timer.start(1000)
         self.update_time()
 
         self.submit_button.clicked.connect(self.set_alarm)
@@ -82,16 +82,15 @@ class Digital_clock(QWidget):
 
     def update_time(self):
         hh = QTime.currentTime().toString("hh")
-        current_time = QTime.currentTime().toString("hh:mm:ss AP" + "\n" + f"{hh}:mm:ss") #AP allows for it to say am or pm
+        current_time = QTime.currentTime().toString("hh:mm:ss AP" + "\n" + f"{hh}:mm:ss")
         self.time_label.setText(current_time)
 
     def set_alarm(self):
         alarm_set = self.alarm_set.toPlainText()
         self.alarm_label.setText(f"Alarm has been set for: {alarm_set}")
 
-        #set_alarm(alarm_time=alarm_set)
         alarm_thread = threading.Thread(target=set_alarm, kwargs={'alarm_time': alarm_set}, daemon=True)
-        #daemon=True: Ensures the alarm background loop automatically dies when you close your clock window.
+        
         alarm_thread.start()
         self.update_time()
 
@@ -107,10 +106,3 @@ if __name__ == '__main__':
     clock = Digital_clock()
     clock.show()
     sys.exit(app.exec_())
-
-#def custom_font()
-    #FOR CUSTOM FONTS
-    #font_id = QFontDatabase.addApplicationFont("filename.ttf")
-    #font_family=QFontDatabase.applicationFontFamilies(font_id)[0]
-    #my_font = QFont(font_family,20)
-    #self.time_label.setFont(my_font)
