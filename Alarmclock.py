@@ -3,16 +3,12 @@ import time
 import pygame
 
 def set_alarm(alarm_time):
-    #print(f"Alarm set for {alarm_time}")
     sound_file="C:\\Users\\aiyub\\Downloads\\Python\\PROJECTS\\shinra tensei.mp3"
     
     is_running = True
     while is_running:
         current_time = datetime.datetime.now().strftime("%H:%M:%S")
-        # spaces between %H, %M, %S and : matter when you check if ther are same (==)
-        #print(current_time)
         if current_time == alarm_time:
-            #print("WAKEY WAKEY ELSE ILL BAKE YIU")
             pygame.mixer.init()
             pygame.mixer.music.load(sound_file)
             pygame.mixer.music.play()
