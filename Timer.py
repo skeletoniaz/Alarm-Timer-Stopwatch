@@ -63,7 +63,6 @@ class Digital_timer(QWidget):
         self.timer_set.setStyleSheet("font-size : 15px")
 
         self.timer_label.setFixedSize(500,20)
-        #self.timer_label.setAlignment
         self.timer_label.setGeometry((self.width() - self.timer_label.width())//2, 70,300,20)
 
         vbox = QVBoxLayout()
@@ -116,10 +115,10 @@ class Digital_timer(QWidget):
         self.time_label.setText(f" \n {days}:{hours:02}:{minutes:02}:{seconds:02}")
 
     def transition1(self):
-        subprocess.Popen([sys.executable, "C:\\Users\\aiyub\\Downloads\\Python\\PROJECTS\\Python\\GUI\\Digital clock\\Stopwatch.py"])
+        subprocess.Popen([sys.executable, "C:\\Users\\<USER>\\Downloads\\Python\\PROJECTS\\Python\\GUI\\Digital clock\\Stopwatch.py"])
         self.hide()
     def transition2(self):
-        subprocess.Popen([sys.executable, "C:\\Users\\aiyub\\Downloads\\Python\\PROJECTS\\Python\\GUI\\Digital clock\\Digital_clock.py"])
+        subprocess.Popen([sys.executable, "C:\\Users\\<USER>\\Downloads\\Python\\PROJECTS\\Python\\GUI\\Digital clock\\Digital_clock.py"])
         self.hide()
 
 if __name__ == '__main__':
