@@ -8,7 +8,7 @@ class Stopwatch(QWidget):
     def __init__(self):
         super().__init__()
 
-        self.time = QTime(0,0,0,0) #(Hours, Mins, Sec, MiliSec)
+        self.time = QTime(0,0,0,0)
         self.time_label = QLabel("00:00:00:00:",self)
         self.start_button = QPushButton("START",self)
         self.stop_button = QPushButton("STOP",self)
@@ -26,7 +26,6 @@ class Stopwatch(QWidget):
         self.setFixedSize(400,300)
         self.setWindowIcon(QIcon("Python/GUI/smug face.png"))
 
-        #VERTICAL ALIGNMENT
         vbox = QVBoxLayout()
         vbox.addWidget(self.time_label)
         self.time_label.setAlignment(Qt.AlignCenter)
@@ -72,7 +71,7 @@ class Stopwatch(QWidget):
         self.timer.timeout.connect(self.update_display)
 
     def start(self):
-        self.timer.start(10) # 10 milliseconds
+        self.timer.start(10)
 
     def stop(self):
         self.timer.stop()
@@ -95,10 +94,10 @@ class Stopwatch(QWidget):
         self.time_label.setText(self.format_time(self.time))
 
     def transition1(self):
-        subprocess.Popen([sys.executable, "C:\\Users\\aiyub\\Downloads\\Python\\PROJECTS\\Python\\GUI\\Digital clock\\Digital_clock.py"])
+        subprocess.Popen([sys.executable, "C:\\Users\\<USER>\\Downloads\\Python\\PROJECTS\\Python\\GUI\\Digital clock\\Digital_clock.py"])
         self.hide()
     def transition2(self):
-        subprocess.Popen([sys.executable, "C:\\Users\\aiyub\\Downloads\\Python\\PROJECTS\\Python\\GUI\\Digital clock\\Timer.py"])
+        subprocess.Popen([sys.executable, "C:\\Users\\<USER>\\Downloads\\Python\\PROJECTS\\Python\\GUI\\Digital clock\\Timer.py"])
         self.hide()
 if __name__ == '__main__':
     app = QApplication(sys.argv)
